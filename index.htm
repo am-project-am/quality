@@ -4,425 +4,710 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>AM PROJECT | Digital Studio</title>
+<meta name="theme-color" content="#F4EFE6">
+<title>AM PROJECT | Creative Digital Studio</title>
 
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
 
 <style>
 :root {
-  --navy:#101d38;
-  --blue:#536987;
-  --white:#fff;
-  --light:#f5f7fb;
+  --navy: #101D38;
+  --navy-light: #344B70;
+  --beige: #F4EFE6;
+  --ivory: #FAF7F1;
+  --cream: #FFFCF7;
+  --border: #E7DED0;
+  --muted: #817969;
 }
 
-*{margin:0;padding:0;box-sizing:border-box}
-
-html{scroll-behavior:smooth}
-
-body{
-  background:var(--white);
-  color:var(--navy);
-  font-family:'Manrope',sans-serif;
-  overflow-x:hidden;
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
-a{text-decoration:none;color:inherit}
-
-header{
-  position:fixed;
-  top:0;
-  width:100%;
-  height:82px;
-  padding:0 8%;
-  display:flex;
-  align-items:center;
-  justify-content:space-between;
-  z-index:100;
-  background:rgba(255,255,255,.85);
-  backdrop-filter:blur(18px);
-  border-bottom:1px solid #edf0f5;
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 90px;
 }
 
-.logo{
-  font-family:'Playfair Display',serif;
-  font-size:25px;
-  letter-spacing:4px;
-  font-weight:600;
+body {
+  background: var(--beige);
+  color: var(--navy);
+  font-family: 'Manrope', sans-serif;
+  overflow-x: hidden;
 }
 
-nav{display:flex;gap:30px}
-
-nav a{
-  font-size:10px;
-  letter-spacing:1.5px;
-  transition:.3s;
+a {
+  color: inherit;
+  text-decoration: none;
 }
 
-nav a:hover{color:#8195b7}
+button {
+  font: inherit;
+}
 
-.hero{
-  min-height:100vh;
-  display:flex;
-  justify-content:center;
-  align-items:center;
-  text-align:center;
-  position:relative;
-  overflow:hidden;
-  padding:130px 20px 100px;
+/* HEADER */
+
+header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 82px;
+  padding: 0 8%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  z-index: 100;
+  background: rgba(250,247,241,.90);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border-bottom: 1px solid rgba(231,222,208,.8);
+}
+
+.logo {
+  font-family: 'Playfair Display', serif;
+  font-size: 25px;
+  letter-spacing: 4px;
+  font-weight: 600;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+nav a {
+  font-size: 10px;
+  letter-spacing: 1.5px;
+  transition: .3s;
+}
+
+nav a:hover {
+  color: #A18A6B;
+}
+
+/* HERO */
+
+.hero {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+  padding: 140px 20px 110px;
   background:
-    radial-gradient(ellipse at center,#f0f4fb 0%,#fff 65%);
+    radial-gradient(ellipse at 50% 45%, #FFFCF6 0%, #F4EFE6 72%);
 }
 
-.orb{
-  position:absolute;
-  border-radius:50%;
-  pointer-events:none;
-  background:linear-gradient(145deg,rgba(255,255,255,.95),rgba(207,221,243,.55));
-  border:1px solid rgba(255,255,255,.9);
-  box-shadow:inset -12px -15px 35px rgba(115,140,181,.12),
-             0 25px 70px rgba(30,55,95,.10);
-  backdrop-filter:blur(8px);
-  animation:float 8s ease-in-out infinite;
+.hero-content {
+  position: relative;
+  z-index: 5;
+  max-width: 900px;
+  animation: entrance 1.5s ease both;
 }
 
-.orb.one{
-  width:180px;height:180px;
-  top:18%;left:9%;
+@keyframes entrance {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
 }
 
-.orb.two{
-  width:110px;height:110px;
-  bottom:18%;right:14%;
-  animation-delay:2s;
+/* FLOATING GLASS ORBS */
+
+.orb {
+  position: absolute;
+  border-radius: 50%;
+  pointer-events: none;
+  background:
+    radial-gradient(circle at 30% 25%,
+    rgba(255,255,255,.98),
+    rgba(233,220,200,.65) 55%,
+    rgba(207,190,161,.35));
+  border: 1px solid rgba(255,255,255,.9);
+  box-shadow:
+    inset -15px -18px 35px rgba(150,126,91,.12),
+    inset 8px 8px 25px rgba(255,255,255,.8),
+    0 25px 70px rgba(80,62,37,.10);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  animation: float 8s ease-in-out infinite;
 }
 
-.orb.three{
-  width:65px;height:65px;
-  top:22%;right:22%;
-  animation-delay:4s;
+.orb.one {
+  width: 185px;
+  height: 185px;
+  top: 17%;
+  left: 9%;
 }
 
-@keyframes float{
-  0%,100%{transform:translateY(0) rotate(0deg)}
-  50%{transform:translateY(-35px) rotate(12deg)}
+.orb.two {
+  width: 115px;
+  height: 115px;
+  bottom: 16%;
+  right: 13%;
+  animation-delay: 2s;
 }
 
-.hero-content{
-  position:relative;
-  z-index:2;
-  animation:entrance 1.5s ease both;
+.orb.three {
+  width: 65px;
+  height: 65px;
+  top: 23%;
+  right: 23%;
+  animation-delay: 4s;
 }
 
-@keyframes entrance{
-  from{opacity:0;transform:translateY(40px)}
-  to{opacity:1;transform:translateY(0)}
+.orb.four {
+  width: 42px;
+  height: 42px;
+  bottom: 25%;
+  left: 24%;
+  animation-delay: 3s;
 }
 
-.eyebrow{
-  font-size:10px;
-  letter-spacing:6px;
-  color:#7d8da8;
-  margin-bottom:30px;
+@keyframes float {
+  0%,100% {
+    transform: translateY(0) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-35px) rotate(12deg);
+  }
 }
 
-.hero h1{
-  font-family:'Playfair Display',serif;
-  font-size:clamp(65px,12vw,135px);
-  font-weight:500;
-  letter-spacing:8px;
-  line-height:1.1;
-  background:linear-gradient(110deg,#101d38,#536b91,#101d38);
-  background-size:200% auto;
-  color:transparent;
-  background-clip:text;
-  -webkit-background-clip:text;
-  animation:shine 6s linear infinite;
+.eyebrow {
+  font-size: 10px;
+  letter-spacing: 6px;
+  color: #97866E;
+  margin-bottom: 30px;
 }
 
-@keyframes shine{
-  to{background-position:200% center}
+.hero h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(55px, 11vw, 130px);
+  font-weight: 500;
+  letter-spacing: 8px;
+  line-height: 1.15;
+  background: linear-gradient(
+    110deg,
+    #101D38,
+    #687B99,
+    #101D38
+  );
+  background-size: 200% auto;
+  color: transparent;
+  background-clip: text;
+  -webkit-background-clip: text;
+  animation: shine 6s linear infinite;
 }
 
-.hero h2{
-  font-weight:400;
-  letter-spacing:3px;
-  font-size:clamp(14px,2vw,21px);
-  margin-top:30px;
+@keyframes shine {
+  to {
+    background-position: 200% center;
+  }
 }
 
-.hero p{
-  color:#78869c;
-  max-width:560px;
-  margin:25px auto;
-  font-size:13px;
-  line-height:2.2;
+.hero h2 {
+  font-weight: 400;
+  letter-spacing: 3px;
+  font-size: clamp(14px, 2vw, 21px);
+  margin-top: 30px;
 }
 
-.button{
-  display:inline-block;
-  padding:17px 38px;
-  margin-top:20px;
-  background:var(--navy);
-  color:white;
-  font-size:10px;
-  letter-spacing:2px;
-  transition:.4s;
+.hero p {
+  color: var(--muted);
+  max-width: 560px;
+  margin: 25px auto;
+  font-size: 13px;
+  line-height: 2.2;
 }
 
-.button:hover{
-  background:#334b70;
-  transform:translateY(-5px);
-  box-shadow:0 15px 35px #101d3825;
+.button {
+  display: inline-block;
+  padding: 17px 38px;
+  margin-top: 20px;
+  background: var(--navy);
+  color: white;
+  font-size: 10px;
+  letter-spacing: 2px;
+  transition: .4s;
+  border: 1px solid var(--navy);
 }
 
-.scroll{
-  position:absolute;
-  bottom:35px;
-  left:50%;
-  transform:translateX(-50%);
-  font-size:9px;
-  letter-spacing:4px;
-  color:#8290a6;
+.button:hover {
+  background: var(--navy-light);
+  transform: translateY(-5px);
+  box-shadow: 0 15px 35px rgba(16,29,56,.15);
 }
 
-.scroll:after{
-  content:"";
-  display:block;
-  width:1px;
-  height:35px;
-  background:#9ba9bd;
-  margin:12px auto 0;
-  animation:scrollline 2s infinite;
+.scroll {
+  position: absolute;
+  bottom: 35px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 9px;
+  letter-spacing: 4px;
+  color: #97866E;
 }
 
-@keyframes scrollline{
-  0%,100%{transform:scaleY(.4);transform-origin:top}
-  50%{transform:scaleY(1);transform-origin:top}
+.scroll:after {
+  content: "";
+  display: block;
+  width: 1px;
+  height: 35px;
+  background: #A99A83;
+  margin: 12px auto 0;
+  animation: scrollline 2s infinite;
 }
 
-section{padding:110px 9%}
-
-.label{
-  text-align:center;
-  font-size:10px;
-  letter-spacing:5px;
-  color:#8a9ab2;
-  margin-bottom:20px;
+@keyframes scrollline {
+  0%,100% {
+    transform: scaleY(.4);
+    transform-origin: top;
+  }
+  50% {
+    transform: scaleY(1);
+    transform-origin: top;
+  }
 }
 
-.heading{
-  text-align:center;
-  font-family:'Playfair Display',serif;
-  font-weight:400;
-  font-size:clamp(36px,5vw,55px);
-  margin-bottom:25px;
+/* GENERAL SECTIONS */
+
+section {
+  padding: 110px 9%;
 }
 
-.intro{
-  max-width:650px;
-  margin:0 auto 60px;
-  text-align:center;
-  color:#7a879c;
-  font-size:13px;
-  line-height:2.2;
+.label {
+  text-align: center;
+  font-size: 10px;
+  letter-spacing: 5px;
+  color: #9B8B75;
+  margin-bottom: 20px;
 }
 
-.cards{
-  display:grid;
-  grid-template-columns:repeat(3,1fr);
-  gap:24px;
+.heading {
+  text-align: center;
+  font-family: 'Playfair Display', serif;
+  font-weight: 400;
+  font-size: clamp(36px, 5vw, 55px);
+  margin-bottom: 25px;
 }
 
-.card{
-  padding:40px 30px;
-  border:1px solid #e9edf4;
-  background:linear-gradient(145deg,#fff,#f7f9fc);
-  transition:.4s;
+.intro {
+  max-width: 650px;
+  margin: 0 auto 60px;
+  text-align: center;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 2.2;
 }
 
-.card:hover{
-  transform:translateY(-10px);
-  box-shadow:0 20px 50px #101d3810;
+/* ABOUT */
+
+#about {
+  background: var(--ivory);
 }
 
-.number{
-  font-family:'Playfair Display',serif;
-  font-size:38px;
-  color:#a5b2c6;
-  margin-bottom:25px;
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
 }
 
-.card h3{
-  font-family:'Playfair Display',serif;
-  font-weight:500;
-  font-size:23px;
-  margin-bottom:15px;
+.card {
+  padding: 40px 30px;
+  border: 1px solid var(--border);
+  background: linear-gradient(145deg, #FFFDF9, #F4EEE3);
+  transition: .4s;
+  position: relative;
+  overflow: hidden;
 }
 
-.card p{
-  font-size:12px;
-  color:#7a879c;
-  line-height:2;
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 20px 50px rgba(80,62,37,.09);
+  border-color: #D6C6AE;
 }
 
-.shopify{
-  background:#f7f9fc;
+.number {
+  font-family: 'Playfair Display', serif;
+  font-size: 38px;
+  color: #B7A58B;
+  margin-bottom: 25px;
 }
 
-.shopify-box{
-  max-width:950px;
-  margin:auto;
-  display:grid;
-  grid-template-columns:1fr 1fr;
-  gap:65px;
-  align-items:center;
+.card h3 {
+  font-family: 'Playfair Display', serif;
+  font-weight: 500;
+  font-size: 23px;
+  margin-bottom: 15px;
 }
 
-.shopify-art{
-  height:330px;
-  display:flex;
-  align-items:center;
-  justify-content:center;
-  background:linear-gradient(145deg,#fff,#e9eff9);
-  border-radius:8px;
-  box-shadow:0 20px 60px #101d3810;
-  overflow:hidden;
+.card p {
+  font-size: 12px;
+  color: var(--muted);
+  line-height: 2;
 }
 
-.shopify-art span{
-  font-family:'Playfair Display',serif;
-  font-size:55px;
-  letter-spacing:4px;
+/* SHOPIFY */
+
+.shopify {
+  background: var(--beige);
 }
 
-.shopify-info h2{
-  font-family:'Playfair Display',serif;
-  font-size:40px;
-  font-weight:400;
-  margin-bottom:25px;
+.shopify-box {
+  max-width: 1050px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 65px;
+  align-items: center;
 }
 
-.shopify-info p{
-  color:#77869c;
-  font-size:13px;
-  line-height:2.1;
-  margin-bottom:17px;
+.shopify-art {
+  height: 350px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background:
+    radial-gradient(circle at 35% 30%, #FFFDF9, #E9DFCF);
+  border: 1px solid rgba(255,255,255,.8);
+  border-radius: 8px;
+  box-shadow: 0 20px 60px rgba(80,62,37,.10);
+  overflow: hidden;
+  position: relative;
 }
 
-.services{
-  display:grid;
-  grid-template-columns:repeat(2,1fr);
-  gap:20px;
-  max-width:1000px;
-  margin:auto;
+.shopify-art:before {
+  content: "";
+  position: absolute;
+  width: 230px;
+  height: 230px;
+  border: 1px solid rgba(16,29,56,.12);
+  border-radius: 50%;
+  animation: rotate 18s linear infinite;
 }
 
-.service{
-  padding:30px;
-  border-bottom:1px solid #e3e8f0;
-  transition:.3s;
+.shopify-art:after {
+  content: "";
+  position: absolute;
+  width: 290px;
+  height: 290px;
+  border: 1px solid rgba(16,29,56,.08);
+  border-radius: 50%;
+  animation: rotate 25s linear infinite reverse;
 }
 
-.service:hover{
-  padding-left:40px;
-  background:#fafbfe;
+@keyframes rotate {
+  to { transform: rotate(360deg); }
 }
 
-.service h3{
-  font-family:'Playfair Display',serif;
-  font-size:23px;
-  font-weight:400;
-  margin-bottom:12px;
+.shopify-art span {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(40px, 5vw, 57px);
+  letter-spacing: 4px;
+  color: var(--navy);
+  position: relative;
+  z-index: 2;
 }
 
-.service p{
-  font-size:12px;
-  line-height:2;
-  color:#78869c;
+.shopify-info h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 40px;
+  font-weight: 400;
+  margin-bottom: 25px;
 }
 
-.statement{
-  text-align:center;
-  background:linear-gradient(130deg,#101d38,#293e62);
-  color:white;
-  padding:110px 20px;
+.shopify-info p {
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 2.1;
+  margin-bottom: 17px;
 }
 
-.statement h2{
-  font-family:'Playfair Display',serif;
-  font-size:clamp(35px,6vw,65px);
-  font-weight:400;
-  margin-bottom:25px;
+/* SERVICES */
+
+.services-section {
+  background: var(--ivory);
 }
 
-.statement p{
-  font-size:12px;
-  letter-spacing:2px;
-  color:#d5deeb;
-  line-height:2;
+.services {
+  display: grid;
+  grid-template-columns: repeat(2,1fr);
+  gap: 20px;
+  max-width: 1000px;
+  margin: auto;
 }
 
-.contact{text-align:center}
-
-.contact p{
-  color:#78869c;
-  font-size:13px;
-  line-height:2;
+.service {
+  padding: 30px;
+  border-bottom: 1px solid var(--border);
+  transition: .35s;
 }
 
-footer{
-  text-align:center;
-  padding:35px 15px;
-  border-top:1px solid #edf0f5;
-  color:#8793a7;
-  font-size:10px;
-  letter-spacing:2px;
+.service:hover {
+  padding-left: 40px;
+  background: #F6F0E7;
 }
 
-footer strong{
-  font-family:'Playfair Display',serif;
-  color:var(--navy);
-  font-size:20px;
+.service h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 23px;
+  font-weight: 400;
+  margin-bottom: 12px;
 }
 
-.reveal{
-  opacity:0;
-  transform:translateY(35px);
-  transition:1s ease;
+.service p {
+  font-size: 12px;
+  line-height: 2;
+  color: var(--muted);
 }
 
-.reveal.show{
-  opacity:1;
-  transform:translateY(0);
+/* OUR PROCESS */
+
+.process {
+  background: var(--beige);
 }
 
-@media(max-width:800px){
-  header{padding:0 5%;height:72px}
-  .logo{font-size:19px;letter-spacing:2px}
-  nav{gap:12px}
-  nav a{font-size:8px}
-  section{padding:80px 6%}
-  .cards{grid-template-columns:1fr}
-  .shopify-box{grid-template-columns:1fr;gap:35px}
-  .shopify-art{height:230px}
-  .services{grid-template-columns:1fr}
-  .orb.one{width:100px;height:100px;left:-25px}
-  .orb.two{width:75px;height:75px;right:0}
-  .orb.three{width:40px;height:40px}
+.process-grid {
+  display: grid;
+  grid-template-columns: repeat(4,1fr);
+  gap: 20px;
+  max-width: 1100px;
+  margin: auto;
 }
 
-@media(max-width:400px){
-  nav{gap:8px}
-  nav a{font-size:7px}
+.process-item {
+  text-align: center;
+  padding: 30px 15px;
+  border-top: 1px solid #D8CBB7;
+  transition: .4s;
+}
+
+.process-item:hover {
+  transform: translateY(-7px);
+}
+
+.process-item span {
+  font-family: 'Playfair Display', serif;
+  font-size: 30px;
+  color: #AA9677;
+}
+
+.process-item h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 20px;
+  font-weight: 400;
+  margin: 18px 0 12px;
+}
+
+.process-item p {
+  font-size: 11px;
+  line-height: 1.9;
+  color: var(--muted);
+}
+
+/* STATEMENT */
+
+.statement {
+  text-align: center;
+  background: linear-gradient(130deg,#101D38,#293E62);
+  color: white;
+  padding: 110px 20px;
+  position: relative;
+  overflow: hidden;
+}
+
+.statement:before {
+  content: "";
+  position: absolute;
+  width: 350px;
+  height: 350px;
+  border-radius: 50%;
+  border: 1px solid rgba(255,255,255,.12);
+  top: -180px;
+  left: -100px;
+}
+
+.statement h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(35px,6vw,65px);
+  font-weight: 400;
+  margin-bottom: 25px;
+  position: relative;
+}
+
+.statement p {
+  font-size: 12px;
+  letter-spacing: 2px;
+  color: #E0D8CA;
+  line-height: 2;
+}
+
+/* CONTACT */
+
+.contact {
+  text-align: center;
+  background: var(--beige);
+}
+
+.contact p {
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 2;
+}
+
+/* FOOTER */
+
+footer {
+  text-align: center;
+  padding: 40px 15px;
+  border-top: 1px solid var(--border);
+  background: var(--ivory);
+  color: #978B79;
+  font-size: 10px;
+  letter-spacing: 2px;
+}
+
+footer strong {
+  font-family: 'Playfair Display', serif;
+  color: var(--navy);
+  font-size: 22px;
+}
+
+footer a:hover {
+  color: var(--navy);
+}
+
+/* REVEAL ANIMATION */
+
+.reveal {
+  opacity: 0;
+  transform: translateY(35px);
+  transition: opacity 1s ease, transform 1s ease;
+}
+
+.reveal.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* MOBILE */
+
+@media(max-width:800px) {
+  header {
+    padding: 0 5%;
+    height: 72px;
+  }
+
+  .logo {
+    font-size: 19px;
+    letter-spacing: 2px;
+  }
+
+  nav {
+    gap: 12px;
+  }
+
+  nav a {
+    font-size: 8px;
+  }
+
+  section {
+    padding: 80px 6%;
+  }
+
+  .cards {
+    grid-template-columns: 1fr;
+  }
+
+  .shopify-box {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+
+  .shopify-art {
+    height: 240px;
+  }
+
+  .services {
+    grid-template-columns: 1fr;
+  }
+
+  .process-grid {
+    grid-template-columns: repeat(2,1fr);
+  }
+
+  .orb.one {
+    width: 100px;
+    height: 100px;
+    left: -25px;
+  }
+
+  .orb.two {
+    width: 75px;
+    height: 75px;
+    right: 0;
+  }
+
+  .orb.three {
+    width: 40px;
+    height: 40px;
+  }
+
+  .orb.four {
+    width: 30px;
+    height: 30px;
+  }
+}
+
+@media(max-width:400px) {
+  nav {
+    gap: 8px;
+  }
+
+  nav a {
+    font-size: 7px;
+    letter-spacing: .5px;
+  }
+
+  .logo {
+    font-size: 17px;
+  }
+}
+
+/* ACCESSIBILITY */
+
+@media(prefers-reduced-motion:reduce) {
+  *,*::before,*::after {
+    animation-duration:.01ms !important;
+    transition-duration:.01ms !important;
+    scroll-behavior:auto !important;
+  }
+
+  .reveal {
+    opacity:1;
+    transform:none;
+  }
 }
 </style>
 </head>
 
 <body>
 
+<!-- HEADER -->
+
 <header>
   <a class="logo" href="#">AM PROJECT</a>
+
   <nav>
     <a href="#about">ՄԱՍԻՆ</a>
     <a href="#shopify">SHOPIFY</a>
@@ -431,13 +716,17 @@ footer strong{
   </nav>
 </header>
 
+<!-- HERO -->
+
 <div class="hero">
 
   <div class="orb one"></div>
   <div class="orb two"></div>
   <div class="orb three"></div>
+  <div class="orb four"></div>
 
   <div class="hero-content">
+
     <div class="eyebrow">CREATIVE DIGITAL STUDIO</div>
 
     <h1>AM PROJECT</h1>
@@ -450,15 +739,24 @@ footer strong{
       տեխնոլոգիաներին։
     </p>
 
-    <a href="#about" class="button">ԲԱՑԱՀԱՅՏԵԼ ԱՎԵԼԻՆ</a>
+    <a href="#about" class="button">
+      ԲԱՑԱՀԱՅՏԵԼ ԱՎԵԼԻՆ
+    </a>
+
   </div>
 
   <div class="scroll">SCROLL TO EXPLORE</div>
+
 </div>
 
+<!-- ABOUT WEBSITE -->
+
 <section id="about">
+
   <div class="label">DISCOVER THE DIGITAL WORLD</div>
+
   <h2 class="heading reveal">Ի՞նչ է կայքը</h2>
+
   <p class="intro reveal">
     Կայքը ձեր բիզնեսի թվային ներկայությունն է։
     Այն հնարավորություն է տալիս ներկայացնել ձեր
@@ -467,128 +765,260 @@ footer strong{
   </p>
 
   <div class="cards">
+
     <div class="card reveal">
       <div class="number">01</div>
       <h3>Թվային ներկայություն</h3>
-      <p>Ձեր բիզնեսի անհատական տարածքը համացանցում՝ հասանելի ցանկացած պահի։</p>
+      <p>
+        Ձեր բիզնեսի անհատական տարածքը համացանցում՝
+        հասանելի ցանկացած պահի և աշխարհի տարբեր
+        կետերից։
+      </p>
     </div>
 
     <div class="card reveal">
       <div class="number">02</div>
       <h3>Վստահություն</h3>
-      <p>Պրոֆեսիոնալ ներկայացում, որը ձևավորում է բրենդի յուրահատուկ կերպարը։</p>
+      <p>
+        Պրոֆեսիոնալ ներկայացում, որը ձևավորում է
+        բրենդի յուրահատուկ կերպարը և օգնում
+        հաճախորդներին ճանաչել ձեզ։
+      </p>
     </div>
 
     <div class="card reveal">
       <div class="number">03</div>
       <h3>Նոր հնարավորություններ</h3>
-      <p>Հաճախորդների հետ կապ, պատվերներ և բիզնեսի զարգացման նոր ուղիներ։</p>
+      <p>
+        Հաճախորդների հետ կապ, պատվերներ և
+        բիզնեսի զարգացման նոր հնարավորություններ։
+      </p>
     </div>
+
   </div>
+
 </section>
 
+<!-- SHOPIFY -->
+
 <section class="shopify" id="shopify">
+
   <div class="label">E-COMMERCE EXPERIENCE</div>
+
   <h2 class="heading reveal">Ի՞նչ է Shopify-ը</h2>
+
   <p class="intro reveal">
     Ձեր սեփական օնլայն խանութը՝ մեկ հարթակում։
   </p>
 
   <div class="shopify-box">
+
     <div class="shopify-art reveal">
       <span>SHOPIFY</span>
     </div>
 
     <div class="shopify-info reveal">
+
       <h2>Սկսեք վաճառել առցանց</h2>
+
       <p>
         Shopify-ը հարթակ է, որի միջոցով ստեղծվում
         և կառավարվում են օնլայն խանութները։
       </p>
+
       <p>
         Դուք կարող եք ներկայացնել ապրանքները,
         ավելացնել լուսանկարներ և գներ, ընդունել
         պատվերներ և կառավարել վաճառքները։
       </p>
+
       <p>
-        Այն հնարավորություն է տալիս ունենալ
-        ձեր բիզնեսին համապատասխան գեղեցիկ
-        և ժամանակակից օնլայն խանութ։
+        Shopify-ը հնարավորություն է տալիս ունենալ
+        ձեր բիզնեսին համապատասխան գեղեցիկ և
+        ժամանակակից օնլայն խանութ։
       </p>
+
     </div>
+
   </div>
+
 </section>
 
-<section id="services">
+<!-- SERVICES -->
+
+<section class="services-section" id="services">
+
   <div class="label">OUR EXPERTISE</div>
+
   <h2 class="heading reveal">Մեր ծառայությունները</h2>
+
   <p class="intro reveal">
     Յուրաքանչյուր մանրուք կարևոր է։
     Յուրաքանչյուր նախագիծ՝ անհատական։
   </p>
 
   <div class="services">
+
     <div class="service reveal">
       <h3>Վեբ կայքերի ստեղծում</h3>
-      <p>Անհատական և բիզնես կայքերի նախագծում և մշակում։</p>
+      <p>
+        Անհատական և բիզնես կայքերի նախագծում
+        և մշակում՝ ժամանակակից մոտեցմամբ։
+      </p>
     </div>
 
     <div class="service reveal">
       <h3>Shopify խանութներ</h3>
-      <p>Ժամանակակից օնլայն խանութների ստեղծում և ձևավորում։</p>
+      <p>
+        Ժամանակակից օնլայն խանութների
+        ստեղծում և անհատական ձևավորում։
+      </p>
     </div>
 
     <div class="service reveal">
       <h3>Անհատական դիզայն</h3>
-      <p>Բրենդին համապատասխան գունային լուծումներ և կառուցվածք։</p>
+      <p>
+        Բրենդին համապատասխան գունային լուծումներ,
+        կառուցվածք և վիզուալ ոճ։
+      </p>
     </div>
 
     <div class="service reveal">
       <h3>Անիմացիաներ</h3>
-      <p>Նուրբ շարժումներ, լուսային էֆեկտներ և ժամանակակից ինտերֆեյս։</p>
+      <p>
+        Նուրբ շարժումներ, լուսային էֆեկտներ
+        և ժամանակակից ինտերֆեյս։
+      </p>
     </div>
+
   </div>
+
 </section>
 
-<div class="statement">
-  <h2>Beyond Design.<br>Beyond Limits.</h2>
-  <p>YOUR VISION. OUR DIGITAL CRAFT.</p>
-</div>
+<!-- WORK PROCESS -->
 
-<section class="contact" id="contact">
-  <div class="label">LET'S CREATE SOMETHING BEAUTIFUL</div>
-  <h2 class="heading reveal">Ստեղծե՞նք միասին</h2>
-  <p class="reveal">
-    Ձեր գաղափարը կարող է դառնալ մեր հաջորդ նախագիծը։
+<section class="process">
+
+  <div class="label">HOW WE WORK</div>
+
+  <h2 class="heading reveal">Մեր աշխատանքային ընթացքը</h2>
+
+  <p class="intro reveal">
+    Գաղափարից մինչև պատրաստ թվային արդյունք։
   </p>
 
-  <a class="button" href="https://instagram.com/amproject.am" target="_blank">
-    CONTACT US
-  </a>
+  <div class="process-grid">
+
+    <div class="process-item reveal">
+      <span>01</span>
+      <h3>Գաղափար</h3>
+      <p>
+        Ծանոթանում ենք ձեր բիզնեսին
+        և նպատակներին։
+      </p>
+    </div>
+
+    <div class="process-item reveal">
+      <span>02</span>
+      <h3>Դիզայն</h3>
+      <p>
+        Ստեղծում ենք անհատական
+        տեսք և կառուցվածք։
+      </p>
+    </div>
+
+    <div class="process-item reveal">
+      <span>03</span>
+      <h3>Ստեղծում</h3>
+      <p>
+        Կառուցում և ծրագրավորում
+        ենք ձեր կայքը։
+      </p>
+    </div>
+
+    <div class="process-item reveal">
+      <span>04</span>
+      <h3>Արդյունք</h3>
+      <p>
+        Պատրաստում ենք կայքը
+        հրապարակման համար։
+      </p>
+    </div>
+
+  </div>
+
 </section>
 
+<!-- BRAND STATEMENT -->
+
+<div class="statement">
+
+  <h2>Beyond Design.<br>Beyond Limits.</h2>
+
+  <p>YOUR VISION. OUR DIGITAL CRAFT.</p>
+
+</div>
+
+<!-- CONTACT -->
+
+<section class="contact" id="contact">
+
+  <div class="label">LET'S CREATE SOMETHING BEAUTIFUL</div>
+
+  <h2 class="heading reveal">Ստեղծե՞նք միասին</h2>
+
+  <p class="reveal">
+    Ձեր գաղափարը կարող է դառնալ մեր հաջորդ նախագիծը։
+    <br>
+    AM PROJECT — Digital Experiences with Purpose.
+  </p>
+
+  <a class="button"
+     href="https://www.instagram.com/amproject.am/"
+     target="_blank"
+     rel="noopener noreferrer">
+    CONTACT US
+  </a>
+
+</section>
+
+<!-- FOOTER -->
+
 <footer>
+
   <strong>AM PROJECT</strong>
-  <p style="margin-top:12px">© 2026 ALL RIGHTS RESERVED</p>
+
+  <p style="margin-top:12px">
+    © 2026 ALL RIGHTS RESERVED
+  </p>
+
   <p style="margin-top:10px">
-    <a href="https://instagram.com/amproject.am" target="_blank">
+    <a href="https://www.instagram.com/amproject.am/"
+       target="_blank"
+       rel="noopener noreferrer">
       INSTAGRAM · @AMPROJECT.AM
     </a>
   </p>
+
 </footer>
 
-<script>
-const observer = new IntersectionObserver(entries => {
-  entries.forEach(entry => {
-    if(entry.isIntersecting){
-      entry.target.classList.add('show');
-      observer.unobserve(entry.target);
-    }
-  });
-},{threshold:0.12});
+<!-- ANIMATION SCRIPT -->
 
-document.querySelectorAll('.reveal').forEach(el=>{
-  observer.observe(el);
+<script>
+const observer = new IntersectionObserver(
+  entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('show');
+        observer.unobserve(entry.target);
+      }
+    });
+  },
+  { threshold: 0.12 }
+);
+
+document.querySelectorAll('.reveal').forEach(element => {
+  observer.observe(element);
 });
 </script>
 
