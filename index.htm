@@ -1,254 +1,364 @@
 ```html
-<section class="am-business">
-  <div class="am-business-inner">
+<section class="am-xmas">
+  <div class="am-snowfall" aria-hidden="true">
+    <i>❄</i><i>❅</i><i>❆</i><i>❄</i><i>❅</i>
+    <i>❆</i><i>❄</i><i>❅</i><i>❆</i><i>❄</i>
+    <i>❅</i><i>❆</i><i>❄</i><i>❅</i><i>❆</i>
+    <i>❄</i><i>❅</i><i>❆</i><i>❄</i><i>❅</i>
+    <i>❆</i><i>❄</i><i>❅</i><i>❆</i><i>❄</i>
+    <i>❅</i><i>❆</i><i>❄</i><i>❅</i><i>❆</i>
+  </div>
 
-    <span class="am-eyebrow">AM PROJECT · WEB DESIGN STUDIO</span>
+  <div class="am-xmas-content">
 
-    <h2>
-      Your Business.<br>
-      <em>Our Digital Creation.</em>
-    </h2>
+    <div class="am-xmas-logo">AM PROJECT</div>
 
-    <div class="am-divider">
+    <div class="am-xmas-star">✧</div>
+
+    <p class="am-xmas-overline">
+      A SEASON OF MAGIC & NEW BEGINNINGS
+    </p>
+
+    <h1>
+      Merry Christmas
+      <span>&</span>
+      Happy New Year
+    </h1>
+
+    <div class="am-xmas-divider">
       <span></span> ✦ <span></span>
     </div>
 
-    <p class="am-intro">
-      We create professional websites for businesses,
-      including cafés, restaurants, doctors, lawyers,
-      and other professionals.
+    <p class="am-xmas-message">
+      May your holidays be filled with warmth,
+      happiness and unforgettable moments.
+      May the New Year bring fresh inspiration,
+      beautiful opportunities and dreams
+      that become reality.
     </p>
 
-    <p class="am-subtext">
-      Thoughtfully designed. Professionally developed.
-      Created to make your business stand out.
-    </p>
-
-    <div class="am-business-grid">
-
-      <div class="am-business-item">
-        <span>01</span>
-        <div class="am-symbol">☕</div>
-        <h3>CAFÉS & RESTAURANTS</h3>
-        <p>Elegant websites for memorable dining experiences.</p>
-      </div>
-
-      <div class="am-business-item">
-        <span>02</span>
-        <div class="am-symbol">✧</div>
-        <h3>DOCTORS & CLINICS</h3>
-        <p>Professional digital presence for healthcare experts.</p>
-      </div>
-
-      <div class="am-business-item">
-        <span>03</span>
-        <div class="am-symbol">⚖</div>
-        <h3>LAWYERS</h3>
-        <p>Refined websites that communicate trust and expertise.</p>
-      </div>
-
-      <div class="am-business-item">
-        <span>04</span>
-        <div class="am-symbol">◇</div>
-        <h3>OTHER BUSINESSES</h3>
-        <p>Custom digital solutions tailored to your brand.</p>
-      </div>
-
+    <div class="am-xmas-tree">
+      <span class="tree-star">✧</span>
+      <div class="tree">🎄</div>
+      <span class="tree-star">✧</span>
     </div>
 
-    <div class="am-business-footer">
-      <h3>LET'S BUILD YOUR DIGITAL PRESENCE.</h3>
-      <p>Have an idea? We'd love to bring it to life.</p>
-      <a href="https://www.instagram.com/amproject.am/"
-         target="_blank">
-         CONTACT US · @amproject.am ↗
-      </a>
+    <p class="am-xmas-wish">
+      Here's to a beautiful year ahead,
+      filled with creativity, success and new possibilities.
+    </p>
+
+    <div class="am-xmas-sign">
+      WITH WARMEST WISHES
+      <strong>AM PROJECT</strong>
+    </div>
+
+    <a class="am-xmas-link"
+       href="https://www.instagram.com/amproject.am/"
+       target="_blank">
+       @amproject.am ↗
+    </a>
+
+    <div class="am-xmas-footer">
+      <span></span>
+      <p>CREATE · INSPIRE · DREAM</p>
+      <span></span>
     </div>
 
   </div>
 </section>
 
 <style>
-.am-business {
-  background: #f5eee3;
-  padding: 85px 22px;
-  color: #192b46;
-  font-family: Georgia, serif;
-  text-align: center;
+.am-xmas,
+.am-xmas * {
+  box-sizing: border-box;
+}
+
+.am-xmas {
+  position: relative;
+  isolation: isolate;
   overflow: hidden;
+  background:
+    radial-gradient(ellipse at 50% 40%, #fffdf8 0%, #f5eee3 75%);
+  padding: 90px 20px;
+  color: #192b46;
+  text-align: center;
+  font-family: Georgia, serif;
+  min-height: 700px;
 }
 
-.am-business-inner {
-  max-width: 960px;
+.am-xmas-content {
+  position: relative;
+  z-index: 3;
+  max-width: 760px;
   margin: auto;
-  animation: amBusinessFade 1.2s ease both;
+  animation: amXmasAppear 1.5s ease both;
 }
 
-.am-eyebrow {
+.am-xmas-logo {
+  font-size: 17px;
+  letter-spacing: 8px;
+  padding-bottom: 25px;
+}
+
+.am-xmas-star {
+  color: #b49b78;
+  font-size: 36px;
+  animation: amStarGlow 2.5s infinite ease-in-out;
+}
+
+.am-xmas-overline {
   font-family: Arial, sans-serif;
   font-size: 10px;
   letter-spacing: 4px;
   color: #a28d72;
+  margin: 22px 0 25px;
 }
 
-.am-business h2 {
-  font-size: clamp(37px, 6vw, 68px);
-  font-weight: 400;
+.am-xmas h1 {
+  font-size: clamp(38px, 7vw, 70px);
   line-height: 1.2;
-  letter-spacing: -1.5px;
-  margin: 35px 0 20px;
-}
-
-.am-business h2 em {
-  color: #a28d72;
   font-weight: 400;
+  letter-spacing: -2px;
+  margin: 0;
 }
 
-.am-divider {
+.am-xmas h1 span {
+  display: block;
+  font-style: italic;
+  color: #b49b78;
+  font-size: .7em;
+  margin: 8px 0;
+}
+
+.am-xmas-divider {
   display: flex;
   align-items: center;
   justify-content: center;
-  gap: 15px;
+  gap: 18px;
   color: #b49b78;
-  margin: 28px 0;
+  margin: 35px 0;
 }
 
-.am-divider span {
-  width: 50px;
+.am-xmas-divider span {
+  width: 65px;
   height: 1px;
   background: #cbb89e;
 }
 
-.am-intro {
-  max-width: 650px;
+.am-xmas-message {
+  max-width: 540px;
   margin: auto;
-  font-size: 18px;
+  font-size: 17px;
+  line-height: 2;
+  color: #35445a;
+}
+
+.am-xmas-tree {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 25px;
+  margin: 35px 0;
+}
+
+.am-xmas-tree .tree {
+  font-size: 65px;
+  animation: amTreeMove 4s ease-in-out infinite;
+}
+
+.tree-star {
+  font-size: 23px;
+  color: #b49b78;
+  animation: amStarGlow 2s infinite alternate;
+}
+
+.am-xmas-wish {
+  max-width: 500px;
+  margin: auto;
+  color: #8c7b68;
+  font-size: 15px;
+  font-style: italic;
   line-height: 1.9;
 }
 
-.am-subtext {
-  color: #8c7b68;
-  font-size: 14px;
-  line-height: 1.8;
-  margin-top: 15px;
+.am-xmas-sign {
+  margin-top: 45px;
+  font-family: Arial, sans-serif;
+  font-size: 9px;
+  letter-spacing: 4px;
+  color: #a28d72;
+  line-height: 2.5;
 }
 
-.am-business-grid {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 22px;
-  margin: 65px 0;
-}
-
-.am-business-item {
-  padding: 32px 25px;
-  border: 1px solid #dfd1be;
-  background: rgba(255,250,241,.45);
-  transition: .4s ease;
-}
-
-.am-business-item:hover {
-  transform: translateY(-6px);
-  border-color: #a28d72;
-  background: #fffaf1;
-}
-
-.am-business-item > span {
+.am-xmas-sign strong {
   display: block;
-  text-align: left;
-  color: #b49b78;
+  font-family: Georgia, serif;
+  color: #192b46;
+  font-size: 22px;
+  font-weight: 400;
+  letter-spacing: 5px;
+}
+
+.am-xmas-link {
+  display: inline-block;
+  margin-top: 25px;
+  padding: 14px 32px;
+  border: 1px solid #cbb89e;
+  color: #192b46;
+  font-family: Arial, sans-serif;
   font-size: 11px;
   letter-spacing: 2px;
-}
-
-.am-symbol {
-  font-size: 30px;
-  color: #a28d72;
-  margin: 15px 0;
-}
-
-.am-business-item h3 {
-  font-family: Arial, sans-serif;
-  font-size: 12px;
-  letter-spacing: 2px;
-  font-weight: 500;
-  margin: 12px 0;
-}
-
-.am-business-item p {
-  font-size: 14px;
-  color: #807565;
-  line-height: 1.8;
-  margin: 0;
-}
-
-.am-business-footer {
-  border-top: 1px solid #d8c9b5;
-  padding-top: 38px;
-}
-
-.am-business-footer h3 {
-  font-size: 21px;
-  font-weight: 400;
-  letter-spacing: 1px;
-}
-
-.am-business-footer p {
-  font-size: 14px;
-  color: #8c7b68;
-  margin: 15px 0 25px;
-}
-
-.am-business-footer a {
-  display: inline-block;
-  color: #192b46;
-  border: 1px solid #b49b78;
-  padding: 17px 30px;
-  font-family: Arial, sans-serif;
-  font-size: 10px;
-  letter-spacing: 2px;
   text-decoration: none;
-  transition: .35s ease;
+  transition: .4s;
 }
 
-.am-business-footer a:hover {
+.am-xmas-link:hover {
   background: #192b46;
   color: #f5eee3;
-  border-color: #192b46;
 }
 
-@keyframes amBusinessFade {
-  from {
+.am-xmas-footer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  margin-top: 55px;
+}
+
+.am-xmas-footer span {
+  width: 40px;
+  height: 1px;
+  background: #cbb89e;
+}
+
+.am-xmas-footer p {
+  color: #a28d72;
+  font-family: Arial, sans-serif;
+  font-size: 8px;
+  letter-spacing: 3px;
+}
+
+/* FALLING SNOW */
+
+.am-snowfall {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.am-snowfall i {
+  position: absolute;
+  top: -45px;
+  left: calc(var(--snow-x, 10) * 1%);
+  color: #b49b78;
+  opacity: .65;
+  font-style: normal;
+  font-size: 17px;
+  animation: amSnowFall var(--snow-speed, 10s) linear infinite;
+  animation-delay: var(--snow-delay, 0s);
+  filter: drop-shadow(0 0 3px rgba(180,155,120,.3));
+}
+
+.am-snowfall i:nth-child(1) { --snow-x: 3; --snow-speed: 11s; --snow-delay: -2s; font-size: 13px; }
+.am-snowfall i:nth-child(2) { --snow-x: 10; --snow-speed: 15s; --snow-delay: -8s; font-size: 21px; }
+.am-snowfall i:nth-child(3) { --snow-x: 17; --snow-speed: 9s; --snow-delay: -4s; }
+.am-snowfall i:nth-child(4) { --snow-x: 24; --snow-speed: 13s; --snow-delay: -6s; font-size: 12px; }
+.am-snowfall i:nth-child(5) { --snow-x: 31; --snow-speed: 16s; --snow-delay: -10s; }
+.am-snowfall i:nth-child(6) { --snow-x: 38; --snow-speed: 10s; --snow-delay: -3s; font-size: 23px; }
+.am-snowfall i:nth-child(7) { --snow-x: 45; --snow-speed: 14s; --snow-delay: -7s; }
+.am-snowfall i:nth-child(8) { --snow-x: 52; --snow-speed: 11s; --snow-delay: -5s; font-size: 12px; }
+.am-snowfall i:nth-child(9) { --snow-x: 59; --snow-speed: 17s; --snow-delay: -9s; }
+.am-snowfall i:nth-child(10) { --snow-x: 66; --snow-speed: 12s; --snow-delay: -2s; font-size: 22px; }
+.am-snowfall i:nth-child(11) { --snow-x: 73; --snow-speed: 10s; --snow-delay: -6s; }
+.am-snowfall i:nth-child(12) { --snow-x: 80; --snow-speed: 15s; --snow-delay: -11s; }
+.am-snowfall i:nth-child(13) { --snow-x: 87; --snow-speed: 12s; --snow-delay: -4s; font-size: 14px; }
+.am-snowfall i:nth-child(14) { --snow-x: 94; --snow-speed: 16s; --snow-delay: -8s; }
+.am-snowfall i:nth-child(15) { --snow-x: 7; --snow-speed: 18s; --snow-delay: -12s; }
+.am-snowfall i:nth-child(16) { --snow-x: 20; --snow-speed: 12s; --snow-delay: -9s; }
+.am-snowfall i:nth-child(17) { --snow-x: 35; --snow-speed: 15s; --snow-delay: -3s; }
+.am-snowfall i:nth-child(18) { --snow-x: 49; --snow-speed: 10s; --snow-delay: -7s; }
+.am-snowfall i:nth-child(19) { --snow-x: 62; --snow-speed: 14s; --snow-delay: -5s; }
+.am-snowfall i:nth-child(20) { --snow-x: 76; --snow-speed: 11s; --snow-delay: -10s; }
+.am-snowfall i:nth-child(21) { --snow-x: 90; --snow-speed: 17s; --snow-delay: -6s; }
+.am-snowfall i:nth-child(22) { --snow-x: 14; --snow-speed: 13s; --snow-delay: -11s; }
+.am-snowfall i:nth-child(23) { --snow-x: 42; --snow-speed: 16s; --snow-delay: -4s; }
+.am-snowfall i:nth-child(24) { --snow-x: 56; --snow-speed: 12s; --snow-delay: -8s; }
+.am-snowfall i:nth-child(25) { --snow-x: 69; --snow-speed: 18s; --snow-delay: -2s; }
+.am-snowfall i:nth-child(26) { --snow-x: 83; --snow-speed: 14s; --snow-delay: -7s; }
+.am-snowfall i:nth-child(27) { --snow-x: 96; --snow-speed: 10s; --snow-delay: -5s; }
+.am-snowfall i:nth-child(28) { --snow-x: 28; --snow-speed: 17s; --snow-delay: -12s; }
+.am-snowfall i:nth-child(29) { --snow-x: 60; --snow-speed: 13s; --snow-delay: -9s; }
+.am-snowfall i:nth-child(30) { --snow-x: 78; --snow-speed: 16s; --snow-delay: -3s; }
+
+@keyframes amSnowFall {
+  0% {
+    transform: translate3d(0, -40px, 0) rotate(0deg);
     opacity: 0;
-    transform: translateY(22px);
   }
-  to {
-    opacity: 1;
-    transform: translateY(0);
+  10% { opacity: .7; }
+  50% {
+    transform: translate3d(35px, 380px, 0) rotate(180deg);
   }
+  90% { opacity: .65; }
+  100% {
+    transform: translate3d(-25px, 850px, 0) rotate(360deg);
+    opacity: 0;
+  }
+}
+
+@keyframes amXmasAppear {
+  from { opacity: 0; transform: translateY(25px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes amStarGlow {
+  0%, 100% { opacity: .5; transform: scale(.9); }
+  50% { opacity: 1; transform: scale(1.2); }
+}
+
+@keyframes amTreeMove {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-7px); }
 }
 
 @media(max-width: 600px) {
-  .am-business {
-    padding: 60px 17px;
+  .am-xmas {
+    padding: 65px 18px;
+    min-height: 650px;
   }
 
-  .am-business-grid {
-    grid-template-columns: 1fr;
-    gap: 15px;
-    margin: 45px 0;
+  .am-xmas h1 {
+    font-size: 39px;
+    letter-spacing: -1px;
   }
 
-  .am-intro {
-    font-size: 16px;
+  .am-xmas-message {
+    font-size: 15px;
   }
 
-  .am-business-item {
-    padding: 25px 20px;
+  .am-xmas-tree .tree {
+    font-size: 52px;
   }
 
-  .am-business-footer h3 {
-    font-size: 18px;
+  .am-xmas-footer {
+    gap: 8px;
+  }
+
+  .am-xmas-footer span {
+    width: 20px;
+  }
+}
+
+@media(prefers-reduced-motion: reduce) {
+  .am-xmas-content,
+  .am-snowfall i,
+  .am-xmas-tree .tree,
+  .am-xmas-star,
+  .tree-star {
+    animation: none !important;
   }
 }
 </style>
