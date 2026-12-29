@@ -1,179 +1,226 @@
 ```html
-<section class="am-studio">
-  <div class="am-studio-inner">
+<section class="am-business">
+  <div class="am-business-inner">
 
-    <span class="am-top">AM PROJECT — DIGITAL CREATIVE STUDIO</span>
+    <span class="am-eyebrow">AM PROJECT · WEB DESIGN STUDIO</span>
 
     <h2>
-      Your Vision.<br>
-      Our <span>Creative Touch.</span>
+      Your Business.<br>
+      <em>Our Digital Creation.</em>
     </h2>
 
-    <div class="am-decoration">
-      <span></span>
-      ✦
-      <span></span>
+    <div class="am-divider">
+      <span></span> ✦ <span></span>
     </div>
 
-    <p class="am-main-text">
-      We design and create beautiful digital experiences
-      that bring brands to life.
+    <p class="am-intro">
+      We create professional websites for businesses,
+      including cafés, restaurants, doctors, lawyers,
+      and other professionals.
     </p>
 
-    <div class="am-services">
-      <div class="am-service">
+    <p class="am-subtext">
+      Thoughtfully designed. Professionally developed.
+      Created to make your business stand out.
+    </p>
+
+    <div class="am-business-grid">
+
+      <div class="am-business-item">
         <span>01</span>
-        <h3>WEBSITE DESIGN</h3>
-        <p>Elegant websites crafted with purpose.</p>
+        <div class="am-symbol">☕</div>
+        <h3>CAFÉS & RESTAURANTS</h3>
+        <p>Elegant websites for memorable dining experiences.</p>
       </div>
 
-      <div class="am-service">
+      <div class="am-business-item">
         <span>02</span>
-        <h3>SHOPIFY STORES</h3>
-        <p>Beautiful online stores made to inspire.</p>
+        <div class="am-symbol">✧</div>
+        <h3>DOCTORS & CLINICS</h3>
+        <p>Professional digital presence for healthcare experts.</p>
       </div>
 
-      <div class="am-service">
+      <div class="am-business-item">
         <span>03</span>
-        <h3>LANDING PAGES</h3>
-        <p>Creative pages that make an impression.</p>
+        <div class="am-symbol">⚖</div>
+        <h3>LAWYERS</h3>
+        <p>Refined websites that communicate trust and expertise.</p>
       </div>
+
+      <div class="am-business-item">
+        <span>04</span>
+        <div class="am-symbol">◇</div>
+        <h3>OTHER BUSINESSES</h3>
+        <p>Custom digital solutions tailored to your brand.</p>
+      </div>
+
     </div>
 
-    <div class="am-bottom">
-      <p>LET'S CREATE SOMETHING TIMELESS</p>
+    <div class="am-business-footer">
+      <h3>LET'S BUILD YOUR DIGITAL PRESENCE.</h3>
+      <p>Have an idea? We'd love to bring it to life.</p>
       <a href="https://www.instagram.com/amproject.am/"
-         target="_blank">@amproject.am ↗</a>
+         target="_blank">
+         CONTACT US · @amproject.am ↗
+      </a>
     </div>
 
   </div>
 </section>
 
 <style>
-.am-studio {
+.am-business {
   background: #f5eee3;
   padding: 85px 22px;
-  font-family: Georgia, serif;
   color: #192b46;
+  font-family: Georgia, serif;
   text-align: center;
   overflow: hidden;
 }
 
-.am-studio-inner {
-  max-width: 900px;
+.am-business-inner {
+  max-width: 960px;
   margin: auto;
-  animation: amFade 1.3s ease both;
+  animation: amBusinessFade 1.2s ease both;
 }
 
-.am-top {
+.am-eyebrow {
   font-family: Arial, sans-serif;
   font-size: 10px;
   letter-spacing: 4px;
   color: #a28d72;
 }
 
-.am-studio h2 {
-  font-size: clamp(39px, 7vw, 76px);
-  line-height: 1.15;
+.am-business h2 {
+  font-size: clamp(37px, 6vw, 68px);
   font-weight: 400;
-  margin: 40px 0 25px;
-  letter-spacing: -2px;
+  line-height: 1.2;
+  letter-spacing: -1.5px;
+  margin: 35px 0 20px;
 }
 
-.am-studio h2 span {
+.am-business h2 em {
   color: #a28d72;
-  font-style: italic;
+  font-weight: 400;
 }
 
-.am-decoration {
+.am-divider {
   display: flex;
   align-items: center;
   justify-content: center;
   gap: 15px;
   color: #b49b78;
-  margin: 30px auto;
+  margin: 28px 0;
 }
 
-.am-decoration span {
-  width: 55px;
+.am-divider span {
+  width: 50px;
   height: 1px;
   background: #cbb89e;
 }
 
-.am-main-text {
-  max-width: 560px;
+.am-intro {
+  max-width: 650px;
   margin: auto;
-  font-size: 17px;
+  font-size: 18px;
   line-height: 1.9;
 }
 
-.am-services {
+.am-subtext {
+  color: #8c7b68;
+  font-size: 14px;
+  line-height: 1.8;
+  margin-top: 15px;
+}
+
+.am-business-grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 20px;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 22px;
   margin: 65px 0;
 }
 
-.am-service {
-  border-top: 1px solid #cbb89e;
-  padding: 25px 12px;
+.am-business-item {
+  padding: 32px 25px;
+  border: 1px solid #dfd1be;
+  background: rgba(255,250,241,.45);
   transition: .4s ease;
 }
 
-.am-service:hover {
-  transform: translateY(-7px);
-  border-color: #192b46;
+.am-business-item:hover {
+  transform: translateY(-6px);
+  border-color: #a28d72;
+  background: #fffaf1;
 }
 
-.am-service span {
+.am-business-item > span {
+  display: block;
+  text-align: left;
   color: #b49b78;
-  font-size: 12px;
+  font-size: 11px;
   letter-spacing: 2px;
 }
 
-.am-service h3 {
+.am-symbol {
+  font-size: 30px;
+  color: #a28d72;
+  margin: 15px 0;
+}
+
+.am-business-item h3 {
   font-family: Arial, sans-serif;
   font-size: 12px;
-  letter-spacing: 1.5px;
-  margin: 20px 0 12px;
+  letter-spacing: 2px;
+  font-weight: 500;
+  margin: 12px 0;
 }
 
-.am-service p {
+.am-business-item p {
   font-size: 14px;
-  line-height: 1.7;
-  color: #6e6b65;
+  color: #807565;
+  line-height: 1.8;
+  margin: 0;
 }
 
-.am-bottom {
+.am-business-footer {
   border-top: 1px solid #d8c9b5;
-  padding-top: 30px;
+  padding-top: 38px;
 }
 
-.am-bottom p {
-  font-family: Arial, sans-serif;
-  font-size: 9px;
-  letter-spacing: 3px;
-  color: #a28d72;
-}
-
-.am-bottom a {
-  display: inline-block;
-  margin-top: 10px;
-  text-decoration: none;
-  color: #192b46;
-  font-size: 20px;
-  transition: .3s;
-}
-
-.am-bottom a:hover {
-  color: #a28d72;
+.am-business-footer h3 {
+  font-size: 21px;
+  font-weight: 400;
   letter-spacing: 1px;
 }
 
-@keyframes amFade {
+.am-business-footer p {
+  font-size: 14px;
+  color: #8c7b68;
+  margin: 15px 0 25px;
+}
+
+.am-business-footer a {
+  display: inline-block;
+  color: #192b46;
+  border: 1px solid #b49b78;
+  padding: 17px 30px;
+  font-family: Arial, sans-serif;
+  font-size: 10px;
+  letter-spacing: 2px;
+  text-decoration: none;
+  transition: .35s ease;
+}
+
+.am-business-footer a:hover {
+  background: #192b46;
+  color: #f5eee3;
+  border-color: #192b46;
+}
+
+@keyframes amBusinessFade {
   from {
     opacity: 0;
-    transform: translateY(25px);
+    transform: translateY(22px);
   }
   to {
     opacity: 1;
@@ -181,23 +228,27 @@
   }
 }
 
-@media(max-width: 650px) {
-  .am-studio {
-    padding: 65px 20px;
+@media(max-width: 600px) {
+  .am-business {
+    padding: 60px 17px;
   }
 
-  .am-services {
+  .am-business-grid {
     grid-template-columns: 1fr;
-    gap: 12px;
+    gap: 15px;
     margin: 45px 0;
   }
 
-  .am-service {
-    padding: 20px;
+  .am-intro {
+    font-size: 16px;
   }
 
-  .am-studio h2 {
-    letter-spacing: -1px;
+  .am-business-item {
+    padding: 25px 20px;
+  }
+
+  .am-business-footer h3 {
+    font-size: 18px;
   }
 }
 </style>
